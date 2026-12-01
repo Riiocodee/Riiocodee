@@ -17,7 +17,7 @@
 
 I'm a Computer Science student at IIIT Kottayam (batch of 2028). I like building technology that solves real problems, and I'm happiest where software meets the physical world: full-stack web apps and AI-powered systems on one side, robotics, drones and automation on the other. I learn by shipping things, then reading why they broke.
 
-- 📍 IIIT Kottayam, Kerala
+- 📍 Jaipur, Rajasthan
 - ✉️ [jr.mpriya225@gmail.com](mailto:jr.mpriya225@gmail.com)
 - 🧠 Learning: generative AI, intelligent agents, scalable software engineering
 - 🚁 Exploring: drone technologies and intelligent automation
@@ -61,40 +61,39 @@ Hardware-driven automation and AI with drone systems.
 
 ## 03 · Missions
 
-<!-- Replace each name, link and description with a real project. Keep each description to one line, then the stack. -->
 <table>
 <tr>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-one">project-one</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/AI-Study-Assistant-Agent">AI Study Assistant Agent</a></b><br/>
+Agentic RAG app that answers questions from your study PDFs. It grades what it retrieves, rewrites the query when the match is weak, then answers.<br/>
+<sub><code>Python · LangGraph · LangChain · ChromaDB · Streamlit</code></sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-two">project-two</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/AI-Mandi">AI Mandi</a></b><br/>
+Real-time market assistant for Indian vendors and buyers: live chat translated across English, Hindi, Malayalam and Tamil, with price discovery and negotiation hints.<br/>
+<sub><code>React · Vite · Tailwind · Node.js · Socket.io</code></sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-three">project-three</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/Virtual-defect-dectection">Manufacturing Defect Detection</a></b><br/>
+Computer vision system that spots defects in product images with CNN, ResNet, EfficientNet and Vision Transformer models, with Grad-CAM explanations and live inference.<br/>
+<sub><code>PyTorch · OpenCV · Grad-CAM · ONNX · Streamlit</code></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-four">project-four</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/AI-Resume-Screening">AI Resume Screening</a></b><br/>
+Ranks resumes against a job description using semantic similarity, with skill extraction and an explanation of why each candidate scored the way they did.<br/>
+<sub><code>Python · Sentence-BERT · spaCy · Streamlit</code></sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-five">project-five</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/AI-Course-Builder">AI Course Builder</a></b><br/>
+Learning-path platform with a course prerequisite graph, a Dijkstra-based path optimizer, quizzes, achievements and a progress analytics dashboard.<br/>
+<sub><code>Flask · JavaScript · Vis.js · Chart.js</code></sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/Riiocodee/project-six">project-six</a></b><br/>
-What it does in one line, and the problem it solves.<br/>
-<sub><code>stack · stack · stack</code></sub>
+<b><a href="https://github.com/Riiocodee/AI-for-Bharat-WalkAuth">ZeroInterface (in progress)</a></b><br/>
+Hands-free retail payments that identify a customer by their gait, so no phone, card or QR code is needed. Currently in the design stage.<br/>
+<sub><code>Computer vision · Deep learning · In design</code></sub>
 </td>
 </tr>
 </table>
@@ -115,22 +114,41 @@ What it does in one line, and the problem it solves.<br/>
 
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+**AI, ML and data**
+
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6446?style=flat-square)
+![spaCy](https://img.shields.io/badge/-spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 **Tools**
 
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Areas I work in**
 
 ![Generative AI](https://img.shields.io/badge/-Generative%20AI-8B5CF6?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-0EA5E9?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-0EA5E9?style=flat-square)
 ![Real-time Web](https://img.shields.io/badge/-Real--time%20Web-22C55E?style=flat-square)
 ![Robotics](https://img.shields.io/badge/-Robotics-F97316?style=flat-square)
 ![Drone Automation](https://img.shields.io/badge/-Drone%20Automation-EF4444?style=flat-square)
-
-<!-- Add a badge only after you have built something real with a tool, for example React, Node.js, Flask or MongoDB. -->
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
 

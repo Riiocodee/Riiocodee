@@ -89,12 +89,12 @@
   <!-- identity -->
   <text x="410" y="108" class="rise r1 txt" style="font-size:40px;font-weight:700">Riya Singh</text>
   <rect x="410" y="120" width="96" height="3" rx="1.5" fill="#fbbf24" class="rise r2"/>
-  <text x="410" y="150" class="rise r2 cyan lab">COMPUTER SCIENCE · IIIT KOTTAYAM · 2028</text>
+  <text x="410" y="150" class="rise r2 cyan lab">COMPUTER SCIENCE · 2028</text>
 
   <!-- telemetry -->
   <g>
     <text x="410" y="196" class="rise r3 dim lab">BASE</text>
-    <text x="490" y="196" class="rise r3 txt val">IIIT Kottayam, Kerala</text>
+    <text x="490" y="196" class="rise r3 txt val">Jaipur, Rajasthan</text>
 
     <text x="410" y="224" class="rise r4 dim lab">BUILD</text>
     <text x="490" y="224" class="rise r4 txt val">Full-stack apps, AI systems</text>

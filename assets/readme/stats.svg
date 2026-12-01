@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="GitHub statistics for Riiocodee">
+<defs><clipPath id="bar"><rect x="470" y="62" width="398" height="14" rx="7"/></clipPath><style>text{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace}.tag{font-size:12px;letter-spacing:2px;fill:#64748b}.lab{font-size:11px;letter-spacing:1.5px;fill:#64748b}.num{font-size:30px;font-weight:700;fill:#fbbf24}.ln{font-size:13px;fill:#e2e8f0}.pc{font-size:13px;fill:#64748b}.rise{opacity:0;animation:rise .6s ease-out forwards}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}</style></defs>
+<rect x="1" y="1" width="898" height="248" rx="14" fill="#0b1220" stroke="#1e2a44" stroke-width="2"/>
+<g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.7"><path d="M14 38V14H38"/><path d="M886 38V14H862"/><path d="M14 212V236H38"/><path d="M886 212V236H862"/></g>
+<text x="32" y="38" class="tag">// TELEMETRY · RIIOCODEE</text>
+<text x="470" y="38" class="tag">// LANGUAGES BY CODE SIZE</text>
+<path d="M440 24V226" stroke="#1e2a44"/>
+<g class="rise" style="animation-delay:0.00s"><text x="32" y="82" class="lab">REPOS</text><text x="32" y="116" class="num">10</text></g>
+<g class="rise" style="animation-delay:0.15s"><text x="166" y="82" class="lab">STARS</text><text x="166" y="116" class="num">0</text></g>
+<g class="rise" style="animation-delay:0.30s"><text x="300" y="82" class="lab">FOLLOWERS</text><text x="300" y="116" class="num">1</text></g>
+<g class="rise" style="animation-delay:0.45s"><text x="32" y="162" class="lab">PRS MERGED</text><text x="32" y="196" class="num">5</text></g>
+<g class="rise" style="animation-delay:0.60s"><text x="166" y="162" class="lab">COMMITS / YR</text><text x="166" y="196" class="num">64</text></g>
+<g class="rise" style="animation-delay:0.75s"><text x="300" y="162" class="lab">REVIEWS / YR</text><text x="300" y="196" class="num">0</text></g>
+<g clip-path="url(#bar)"><rect x="470" y="62" width="398" height="14" fill="#16223a"/>
+<rect x="470.00" y="62" width="278.02" height="14" fill="#3572A5"/>
+<rect x="748.02" y="62" width="88.85" height="14" fill="#f1e05a"/>
+<rect x="836.87" y="62" width="17.46" height="14" fill="#555555"/>
+<rect x="854.34" y="62" width="5.99" height="14" fill="#e34c26"/>
+<rect x="860.33" y="62" width="4.48" height="14" fill="#663399"/>
+<rect x="864.81" y="62" width="3.19" height="14" fill="#012456"/>
+</g>
+<g class="rise" style="animation-delay:0.00s"><circle cx="475" cy="108" r="5" fill="#3572A5"/><text x="488" y="112" class="ln">Python</text><text x="630" y="112" class="pc" text-anchor="end">69.9%</text></g>
+<g class="rise" style="animation-delay:0.15s"><circle cx="675" cy="108" r="5" fill="#f1e05a"/><text x="688" y="112" class="ln">JavaScript</text><text x="830" y="112" class="pc" text-anchor="end">22.3%</text></g>
+<g class="rise" style="animation-delay:0.30s"><circle cx="475" cy="138" r="5" fill="#555555"/><text x="488" y="142" class="ln">C</text><text x="630" y="142" class="pc" text-anchor="end">4.4%</text></g>
+<g class="rise" style="animation-delay:0.45s"><circle cx="675" cy="138" r="5" fill="#e34c26"/><text x="688" y="142" class="ln">HTML</text><text x="830" y="142" class="pc" text-anchor="end">1.5%</text></g>
+<g class="rise" style="animation-delay:0.60s"><circle cx="475" cy="168" r="5" fill="#663399"/><text x="488" y="172" class="ln">CSS</text><text x="630" y="172" class="pc" text-anchor="end">1.1%</text></g>
+<g class="rise" style="animation-delay:0.75s"><circle cx="675" cy="168" r="5" fill="#012456"/><text x="688" y="172" class="ln">PowerShell</text><text x="830" y="172" class="pc" text-anchor="end">0.8%</text></g>
+</svg>

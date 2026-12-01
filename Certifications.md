@@ -6,3 +6,5 @@
 | Generative AI | Infosys |
 | Generative AI Mastermind | Outskill |
 | C and C++ Programming | University of California, Santa Cruz |
+
+[Back to profile](README.md)

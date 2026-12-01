@@ -65,48 +65,36 @@ Hardware-driven automation and AI with drone systems.
 <table>
 <tr>
 <td width="33%" valign="top">
-
-**[project-one](https://github.com/Riiocodee/project-one)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-one">project-one</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 <td width="33%" valign="top">
-
-**[project-two](https://github.com/Riiocodee/project-two)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-two">project-two</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 <td width="33%" valign="top">
-
-**[project-three](https://github.com/Riiocodee/project-three)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-three">project-three</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-
-**[project-four](https://github.com/Riiocodee/project-four)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-four">project-four</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 <td width="33%" valign="top">
-
-**[project-five](https://github.com/Riiocodee/project-five)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-five">project-five</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 <td width="33%" valign="top">
-
-**[project-six](https://github.com/Riiocodee/project-six)**
-What it does in one line, and the problem it solves.
-`stack · stack · stack`
-
+<b><a href="https://github.com/Riiocodee/project-six">project-six</a></b><br/>
+What it does in one line, and the problem it solves.<br/>
+<sub><code>stack · stack · stack</code></sub>
 </td>
 </tr>
 </table>
@@ -148,16 +136,11 @@ What it does in one line, and the problem it solves.
 
 ## 05 · Telemetry
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Riiocodee&show_icons=true&title_color=fbbf24&text_color=e2e8f0&icon_color=38bdf8&bg_color=0b1220&border_color=1e2a44&show=reviews,prs_merged,prs_merged_percentage" width="100%" alt="GitHub stats" />
-</td>
-<td width="50%" valign="top" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riiocodee&langs_count=8&title_color=fbbf24&text_color=e2e8f0&bg_color=0b1220&border_color=1e2a44&layout=compact" width="100%" alt="Top languages" />
-</td>
-</tr>
-</table>
+<div align="center">
+
+<img src="assets/readme/stats.svg" width="100%" alt="GitHub statistics: repositories, stars, followers, merged pull requests, commits and top languages" />
+
+</div>
 
 <div align="center">
 

@@ -175,7 +175,7 @@ Hands-free retail payments that identify a customer by their gait, so no phone, 
 ## 06 · Recent activity
 
 <!-- RECENT-ACTIVITY:START -->
-_Updates automatically every few hours._
+
 <!-- RECENT-ACTIVITY:END -->
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />

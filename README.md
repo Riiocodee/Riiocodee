@@ -172,6 +172,14 @@ Hands-free retail payments that identify a customer by their gait, so no phone, 
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
 
+## 06 · Recent activity
+
+<!-- RECENT-ACTIVITY:START -->
+_Updates automatically every few hours._
+<!-- RECENT-ACTIVITY:END -->
+
+<img src="assets/readme/divider.svg" width="100%" alt="" />
+
 <div align="center">
 
 <sub>Certifications live on their own page: <a href="Certifications.md">view certifications</a></sub>
@@ -181,3 +189,5 @@ Hands-free retail payments that identify a customer by their gait, so no phone, 
 <sub><i>"If debugging is the process of removing software bugs, then programming must be the process of putting them in." — Edsger Dijkstra</i></sub>
 
 </div>
+
+<img src="assets/readme/footer.svg" width="100%" alt="" />

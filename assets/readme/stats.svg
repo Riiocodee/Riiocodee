@@ -8,8 +8,8 @@
 <g class="rise" style="animation-delay:0.00s"><text x="32" y="82" class="lab">REPOS</text><text x="32" y="116" class="num">10</text></g>
 <g class="rise" style="animation-delay:0.15s"><text x="166" y="82" class="lab">STARS</text><text x="166" y="116" class="num">0</text></g>
 <g class="rise" style="animation-delay:0.30s"><text x="300" y="82" class="lab">FOLLOWERS</text><text x="300" y="116" class="num">1</text></g>
-<g class="rise" style="animation-delay:0.45s"><text x="32" y="162" class="lab">PRS MERGED</text><text x="32" y="196" class="num">5</text></g>
-<g class="rise" style="animation-delay:0.60s"><text x="166" y="162" class="lab">COMMITS / YR</text><text x="166" y="196" class="num">78</text></g>
+<g class="rise" style="animation-delay:0.45s"><text x="32" y="162" class="lab">PRS MERGED</text><text x="32" y="196" class="num">6</text></g>
+<g class="rise" style="animation-delay:0.60s"><text x="166" y="162" class="lab">COMMITS / YR</text><text x="166" y="196" class="num">79</text></g>
 <g class="rise" style="animation-delay:0.75s"><text x="300" y="162" class="lab">REVIEWS / YR</text><text x="300" y="196" class="num">0</text></g>
 <g clip-path="url(#bar)"><rect x="470" y="62" width="398" height="14" fill="#16223a"/>
 <rect x="470.00" y="62" width="278.64" height="14" fill="#3572A5"/>

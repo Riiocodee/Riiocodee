@@ -15,7 +15,7 @@
 
 ## 01 · Briefing
 
-I'm a Computer Science student at IIIT Kottayam (batch of 2028). I like building technology that solves real problems, and I'm happiest where software meets the physical world: full-stack web apps and AI-powered systems on one side, robotics, drones and automation on the other. I learn by shipping things, then reading why they broke.
+I'm a Computer Science student at IIIT Kottayam (batch of 2028). I like building technology that solves real problems, and I'm happiest where software meets the physical world: full-stack web apps and AI-powered systems on one side, LLM workflows, drones and automation on the other. I learn by shipping things, then reading why they broke.
 
 - 📍 Jaipur, Rajasthan
 - ✉️ [jr.mpriya225@gmail.com](mailto:jr.mpriya225@gmail.com)

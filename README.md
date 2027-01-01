@@ -180,11 +180,36 @@ _No recent public activity to show yet._
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
 
+## 07 · Certifications
+
 <div align="center">
 
-<sub>Certifications live on their own page: <a href="Certifications.md">view certifications</a></sub>
+<a href="assets/certificates/iit-roorkee-drones.jpg"><img src="assets/certificates/cards/iit-roorkee-drones.png" width="265" alt="AI and ML with Drone Tech, IIT Roorkee, Aug 2026 certificate" /></a>
+<a href="assets/certificates/campuscrew.jpg"><img src="assets/certificates/cards/campuscrew.png" width="265" alt="Certificate of Excellence, CampusCrew, Dec 2026 certificate" /></a>
+<a href="assets/certificates/outskill-genai.jpg"><img src="assets/certificates/cards/outskill-genai.png" width="265" alt="Generative AI Mastermind, Outskill, Sep 2025 certificate" /></a>
+<a href="assets/certificates/adobe-hackathon.jpg"><img src="assets/certificates/cards/adobe-hackathon.png" width="265" alt="Adobe University Hackathon, Adobe, Aug 2026 certificate" /></a>
+<a href="assets/certificates/infosys-genai.jpg"><img src="assets/certificates/cards/infosys-genai.png" width="265" alt="Generative AI, Infosys, Aug 2025 certificate" /></a>
+<a href="assets/certificates/zomathon.jpg"><img src="assets/certificates/cards/zomathon.png" width="265" alt="Zomathon, Coding Ninjas and Eternal, Mar 2026 certificate" /></a>
 
+<details>
+<summary><b>Show 5 more</b></summary>
 <br/>
+
+<a href="assets/certificates/gemini-quiz.jpg"><img src="assets/certificates/cards/gemini-quiz.png" width="265" alt="Google Gemini QuizOff 2026, CampusCrew, Main Quiz certificate" /></a>
+<a href="assets/certificates/gemini-quiz-100k.jpg"><img src="assets/certificates/cards/gemini-quiz-100k.png" width="265" alt="Google Gemini QuizOff 2026, CampusCrew, 100K Special certificate" /></a>
+<a href="assets/certificates/ucsc-c-cpp.jpg"><img src="assets/certificates/cards/ucsc-c-cpp.png" width="265" alt="Coding for Everyone: C and C++, UC Santa Cruz, May 2025 certificate" /></a>
+<a href="assets/certificates/ucsc-c-structured.jpg"><img src="assets/certificates/cards/ucsc-c-structured.png" width="265" alt="C: Structured Programming, UC Santa Cruz, May 2025 certificate" /></a>
+<a href="assets/certificates/ucsc-c-fundamentals.jpg"><img src="assets/certificates/cards/ucsc-c-fundamentals.png" width="265" alt="C: Programming Fundamentals, UC Santa Cruz, May 2025 certificate" /></a>
+
+</details>
+
+<sub>Click a certificate to see it full size, or <a href="Certifications.md">open the list with verification links</a>.</sub>
+
+</div>
+
+<img src="assets/readme/divider.svg" width="100%" alt="" />
+
+<div align="center">
 
 <sub><i>"If debugging is the process of removing software bugs, then programming must be the process of putting them in." — Edsger Dijkstra</i></sub>
 

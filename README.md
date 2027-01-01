@@ -172,15 +172,7 @@ Hands-free retail payments that identify a customer by their gait, so no phone, 
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
 
-## 06 · Recent activity
-
-<!-- RECENT-ACTIVITY:START -->
-_No recent public activity to show yet._
-<!-- RECENT-ACTIVITY:END -->
-
-<img src="assets/readme/divider.svg" width="100%" alt="" />
-
-## 07 · Certifications
+## 06 · Certifications
 
 <div align="center">
 
@@ -208,6 +200,10 @@ _No recent public activity to show yet._
 </div>
 
 <img src="assets/readme/divider.svg" width="100%" alt="" />
+
+<!-- RECENT-ACTIVITY:START -->
+
+<!-- RECENT-ACTIVITY:END -->
 
 <div align="center">
 

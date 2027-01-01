@@ -9,6 +9,9 @@ The README must contain these two marker lines; everything between them is repla
     <!-- RECENT-ACTIVITY:START -->
     <!-- RECENT-ACTIVITY:END -->
 
+The block holds the whole section, heading included, so the section disappears from the
+profile when there is no recent activity and comes back when there is.
+
 Standard library only. Public events only, newest first, at most MAX_ITEMS lines.
 """
 import json
@@ -20,6 +23,8 @@ from datetime import datetime
 START = "<!-- RECENT-ACTIVITY:START -->"
 END = "<!-- RECENT-ACTIVITY:END -->"
 MAX_ITEMS = 8
+HEADING = "## 07 · Recent activity"
+DIVIDER = '<img src="assets/readme/divider.svg" width="100%" alt="" />'
 
 
 def fetch_events(login, token):
@@ -96,8 +101,8 @@ def build(events, login):
         if len(lines) >= MAX_ITEMS:
             break
     if not lines:
-        return "_No recent public activity to show yet._"
-    return "\n".join(lines)
+        return ""  # nothing to show: hide the section
+    return f"\n{HEADING}\n\n" + "\n".join(lines) + f"\n\n{DIVIDER}\n"
 
 
 def demo_events():
